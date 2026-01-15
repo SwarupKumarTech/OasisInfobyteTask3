@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="converter-box">
+            <div class="header">
+                <h1><i class="fas fa-thermometer-half"></i> Temperature Converter</h1>
+                <p class="subtitle">Convert between Celsius, Fahrenheit, and Kelvin</p>
+            </div>
+            
+            <div class="converter">
+                <!-- Input Section -->
+                <div class="input-section">
+                    <div class="input-group">
+                        <label for="temp-input">Enter Temperature:</label>
+                        <input type="number" id="temp-input" value="0" step="0.1">
+                    </div>
+                    
+                    <div class="unit-selection">
+                        <div class="from-unit">
+                            <label>From:</label>
+                            <div class="unit-buttons">
+                                <button class="unit-btn active" data-unit="celsius">°C</button>
+                                <button class="unit-btn" data-unit="fahrenheit">°F</button>
+                                <button class="unit-btn" data-unit="kelvin">K</button>
+                            </div>
+                        </div>
+                        
+                        <div class="swap-button">
+                            <button id="swap-btn">
+                                <i class="fas fa-exchange-alt"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="to-unit">
+                            <label>To:</label>
+                            <div class="unit-buttons">
+                                <button class="unit-btn" data-unit="celsius">°C</button>
+                                <button class="unit-btn active" data-unit="fahrenheit">°F</button>
+                                <button class="unit-btn" data-unit="kelvin">K</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Convert Button -->
+                <button id="convert-btn" class="convert-btn">
+                    <i class="fas fa-calculator"></i> Convert Temperature
+                </button>
+                
+                <!-- Result Section -->
+                <div class="result-section">
+                    <h3>Conversion Result</h3>
+                    <div class="result-display">
+                        <div class="original">
+                            <span id="original-value">0°C</span>
+                            <span class="unit-label" id="original-unit">Celsius</span>
+                        </div>
+                        <div class="arrow">
+                            <i class="fas fa-long-arrow-alt-right"></i>
+                        </div>
+                        <div class="converted">
+                            <span id="converted-value">32°F</span>
+                            <span class="unit-label" id="converted-unit">Fahrenheit</span>
+                        </div>
+                    </div>
+                    <div class="formula">
+                        <p id="formula-text">°F = (°C × 9/5) + 32</p>
+                    </div>
+                </div>
+                
+                <!-- Quick Conversions -->
+                <div class="quick-conversions">
+                    <h4>Quick Conversions:</h4>
+                    <div class="quick-buttons">
+                        <button class="quick-btn" data-from="celsius" data-to="fahrenheit" data-value="0">
+                            0°C → 32°F (Freezing)
+                        </button>
+                        <button class="quick-btn" data-from="fahrenheit" data-to="celsius" data-value="98.6">
+                            98.6°F → 37°C (Body Temp)
+                        </button>
+                        <button class="quick-btn" data-from="celsius" data-to="kelvin" data-value="100">
+                            100°C → 373.15K (Boiling)
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer">
+                <p>Temperature Converter © 2023 | Made with <i class="fas fa-heart"></i></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
